@@ -1,0 +1,9 @@
+{
+  "name": "Nova - Premium 3D E-commerce",
+  "description": "A futuristic, 3D-powered e-commerce platform with premium dark UI, advanced product management, and seamless COD checkout.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
